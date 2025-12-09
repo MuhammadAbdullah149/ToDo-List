@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToDo List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <nav class="nav">
+
+      <a class="navname">ToDo <span>list</span></a>
+
+      <div>
+        <input type="text" class="search" placeholder="Search by title">
+        <button class="searchbtn"><img src="img/search.svg" height="20px" width="20px"></button>
+
+        <div class="theme"></div>
+      </div>
+
+    </nav>
+
+    <div class="loading-container">
+      <div class="loading-content">
+        <h1> ToDo <span>list</span> </h1>
+        <h2> Loading</h2>
+        <div class="loading"></div>
+      </div>
+    </div>
+
+    <div class="edit-container">
+      <div class="edit-content">
+        <h2>Edit Your List Here</h2>
+        <div><input type="text" placeholder="New text for title..." id="newtitle" class="edittext"></div>
+        <div><input type="text" placeholder="new text for Tasks..." id="newtask" class="edittext"></div>
+        <button class="edit-button">Edit <div><img src="img/edit.svg" alt=""></div></button>
+        <button class="close-edit">Close <div><img src="img/close.svg" alt=""></div></button>
+      </div>
+    </div>
+    
+    <div class="del-container">
+      <div class="del-content">
+        <h2>DELETE</h2>
+        <h4>Are you sure do you want to delete the list</h4>
+        <button class="del-button">Delete <div><img src="img/del.svg" alt=""></div></button>
+        <button class="close-del">Close <div><img src="img/close.svg" alt=""></div></button>
+      </div>
+    </div>
+
+    <div class="addcontainer">
+      <div class="adddiv">
+
+        <div class="canceladd">
+          <div class="addbtn">
+            Creat<div></div>
+          </div>
+          <div class="cancelbtn">
+            <div></div>
+          </div>
+        </div>
+
+        <div class="head">
+          <input type="text" class="titleinput" placeholder="Title...">
+        </div>
+
+        <div class="body">
+          <textarea placeholder="Write task here ..." class="taskinput"></textarea>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="home">
+      <div class="add ">
+        <h2>Add Task..</h2>
+        <div></div>
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
